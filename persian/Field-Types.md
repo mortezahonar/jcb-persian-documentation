@@ -1,5 +1,3 @@
-# Field Types in Joomla Component Builder
-
 # انواع فیلد در جوملا کامپوننت بیلدر
 
 ### [Video Tutorial](https://youtu.be/OhLzvThDXls)
