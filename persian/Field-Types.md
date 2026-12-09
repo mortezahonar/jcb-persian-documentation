@@ -1,12 +1,8 @@
 # انواع فیلد در جوملا کامپوننت بیلدر
 
-### [Video Tutorial](https://youtu.be/OhLzvThDXls)
-
 ### [آموزش ویدیویی](https://youtu.be/OhLzvThDXls)
 
-*Use the timestamp links to jump to relevant sections.*
-
-*برای رفتن به بخش‌های مرتبط، از پیوندهای زمان‌دار استفاده کنید.*
+*برای رفتن به بخش‌های مرتبط، از پیوندهای زمان‌دار استفاده کنید.
 
 ---
 
