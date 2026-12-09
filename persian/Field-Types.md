@@ -13,7 +13,7 @@
 Joomla! Component Builder (JCB) generates complete Joomla components, including XML form definitions, models, views, and controllers.
 Understanding **field types** is essential, as they determine what form elements are rendered in your component's admin and site views. Pair this chapter with [JCB Fields](../english/JCB-Fields.md) to see how individual field records consume these field types, define database schema, and stay versioned via repositories.
 
-جوملا کامپوننت بیلدر (Joomla! Component Builder یا JCB) کامپوننت‌های کامل جوملا را تولید می‌کند؛ از جمله تعریف‌های فرم XML، مدل‌ها، ویوها و کنترلرها.
+جوملا کامپوننت بیلدر (Joomla! Component Builder یا JCB) کامپوننت‌های کامل جوملا را تولید می‌کند؛ شامل تعریف‌های فرم XML، مدل‌ها، ویوها و کنترلرها.
 درک انواع فیلد (Field Types) ضروری است، زیرا آن‌ها تعیین می‌کنند چه عناصر فرمی در ویوهای ادمین و سایت کامپوننت شما نمایش داده شوند. این فصل را همراه با [فیلدهای JCB](../english/JCB-Fields.md) بخوانید تا ببینید رکوردهای جداگانهٔ فیلد چگونه از این انواع فیلد استفاده می‌کنند، طرح‌وارهٔ دیتابیس را تعریف می‌کنند و از طریق مخزن‌ها نسخه‌بندی می‌شوند.
 
 A **field type** defines how a field behaves and appears - for example, a text box, checkbox, date picker, list, or repeatable input.
