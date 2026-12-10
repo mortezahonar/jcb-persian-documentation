@@ -14,7 +14,7 @@
 A **field type** defines how a field behaves and appears - for example, a text box, checkbox, date picker, list, or repeatable input.
 These are stored in XML format and processed through Joomla's API to render the form dynamically.
 
-یک نوع فیلد (Field Type) تعیین می‌کند که یک فیلد چگونه رفتار کند و چگونه نمایش داده شود؛ برای مثال، کادر متنی، چک‌باکس، انتخاب‌گر تاریخ، لیست یا ورودی تکرارشونده.
+یک **نوع فیلد (Field Type)** تعیین می‌کند که یک فیلد چگونه رفتار کند و چگونه نمایش داده شود؛ برای مثال، کادر متنی، چک‌باکس، انتخاب‌گر تاریخ، لیست یا ورودی تکرارشونده.
 این موارد در قالب XML ذخیره می‌شوند و برای رندر پویای فرم، از طریق API جوملا پردازش می‌شوند.
 
 Beyond local definitions, JCB also integrates with **Field Type repositories**. Field types are maintained separately—just like
