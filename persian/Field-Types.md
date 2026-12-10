@@ -11,7 +11,7 @@
 ## ۱. مرور
 
 جوملا کامپوننت بیلدر (Joomla! Component Builder یا JCB) کامپوننت‌های کامل جوملا را تولید می‌کند؛ شامل تعریف‌های فرم XML، مدل‌ها، ویوها و کنترلرها.
-درک انواع فیلد (Field Types) ضروری است، زیرا آن‌ها تعیین می‌کنند چه المنتهای فرمی در ویوهای ادمین و سایت کامپوننت شما نمایش داده شوند. این فصل را همراه با [فیلدهای JCB](../persian/JCB-Fields.md) بخوانید تا ببینید رکوردهای جداگانهٔ فیلد چگونه از این انواع فیلد استفاده می‌کنند، اسکیمای دیتابیس را تعریف می‌کنند و از طریق مخزن‌ها نسخه‌بندی می‌شوند.
+درک انواع فیلد (Field Types) ضروری است، زیرا آن‌ها تعیین می‌کنند چه المنتهای فرمی در ویوهای ادمین و سایت کامپوننت شما نمایش داده شوند. این فصل را همراه با [فیلدهای JCB](./JCB-Fields.md) بخوانید تا ببینید رکوردهای جداگانهٔ فیلد چگونه از این انواع فیلد استفاده می‌کنند، اسکیمای دیتابیس را تعریف می‌کنند و از طریق مخزن‌ها نسخه‌بندی می‌شوند.
 
 A **field type** defines how a field behaves and appears - for example, a text box, checkbox, date picker, list, or repeatable input.
 These are stored in XML format and processed through Joomla's API to render the form dynamically.
@@ -20,10 +20,10 @@ These are stored in XML format and processed through Joomla's API to render the 
 این موارد در قالب XML ذخیره می‌شوند و برای رندر پویای فرم، از طریق API جوملا پردازش می‌شوند.
 
 Beyond local definitions, JCB also integrates with **Field Type repositories**. Field types are maintained separately—just like
-[packages](../english/How-to-install-jcb-packages.md) and [snippets](../english/General-overview-of-how-community-snippets-work.md)—so you can share,
+[packages](./How-to-install-jcb-packages.md) and [snippets](./General-overview-of-how-community-snippets-work.md)—so you can share,
 reuse, and synchronise them across projects or entire teams.
 
-علاوه بر تعریف‌های محلی، جوملا کامپوننت بیلدر (JCB) با مخزن‌های انواع فیلد نیز یکپارچه است. انواع فیلد جداگانه نگه‌داری می‌شوند؛ درست مانند [پکیج‌ها](../english/How-to-install-jcb-packages.md) و [قطعه‌کدها](../english/General-overview-of-how-community-snippets-work.md)؛ بنابراین می‌توانید آن‌ها را در پروژه‌ها یا تیم‌های مختلف به‌اشتراک بگذارید، دوباره استفاده کنید و همگام‌سازی کنید.
+علاوه بر تعریف‌های محلی، جوملا کامپوننت بیلدر (JCB) با مخزن‌های انواع فیلد نیز یکپارچه است. انواع فیلد جداگانه نگه‌داری می‌شوند؛ درست مانند [پکیج‌ها](./How-to-install-jcb-packages.md) و [قطعه‌کدها](./General-overview-of-how-community-snippets-work.md)؛ بنابراین می‌توانید آن‌ها را در پروژه‌ها یا تیم‌های مختلف به‌اشتراک بگذارید، دوباره استفاده کنید و همگام‌سازی کنید.
 
 > **Key Concept:**
 > All fields exist within views - either **list views** (plural) or **edit views** (single).
