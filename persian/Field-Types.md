@@ -14,11 +14,7 @@
 یک **نوع فیلد (Field Type)** تعیین می‌کند که یک فیلد چگونه رفتار کند و چگونه نمایش داده شود؛ برای مثال، کادر متنی، چک‌باکس، انتخاب‌گر تاریخ، لیست یا ورودی تکرارشونده.
 این موارد در قالب XML ذخیره می‌شوند و برای رندر پویای فرم، از طریق API جوملا پردازش می‌شوند.
 
-Beyond local definitions, JCB also integrates with **Field Type repositories**. Field types are maintained separately—just like
-[packages](./How-to-install-jcb-packages.md) and [snippets](./General-overview-of-how-community-snippets-work.md)—so you can share,
-reuse, and synchronise them across projects or entire teams.
-
-علاوه بر تعریف‌های لوکال، جوملا کامپوننت بیلدر (JCB) با **مخزن‌های انواع فیلد** نیز یکپارچه است. انواع فیلد جداگانه نگه‌داری می‌شوند؛ درست مانند [پکیج‌ها](./How-to-install-jcb-packages.md) و [قطعه‌کدها](./General-overview-of-how-community-snippets-work.md)؛ بنابراین می‌توانید آن‌ها را در پروژه‌ها یا تیم‌های مختلف به‌اشتراک بگذارید، دوباره استفاده کنید و همگام‌سازی کنید.
+علاوه بر تعریف‌های لوکال، جوملا کامپوننت بیلدر (JCB) با **مخزن‌های انواع فیلد** نیز یکپارچه است. انواع فیلد جداگانه نگه‌داری می‌شوند —درست مانند [پکیج‌ها](./How-to-install-jcb-packages.md) و [قطعه‌کدها](./General-overview-of-how-community-snippets-work.md)— بنابراین می‌توانید آن‌ها را در پروژه‌ها یا تیم‌های مختلف به‌اشتراک بگذارید، دوباره استفاده کنید و همگام‌سازی کنید.
 
 > **Key Concept:**
 > All fields exist within views - either **list views** (plural) or **edit views** (single).
