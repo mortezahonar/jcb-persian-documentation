@@ -16,12 +16,8 @@
 
 علاوه بر تعریف‌های لوکال، جوملا کامپوننت بیلدر (JCB) با **مخزن‌های انواع فیلد** نیز یکپارچه است. انواع فیلد جداگانه نگه‌داری می‌شوند —درست مانند [پکیج‌ها](./How-to-install-jcb-packages.md) و [قطعه‌کدها](./General-overview-of-how-community-snippets-work.md)— بنابراین می‌توانید آن‌ها را در پروژه‌ها یا تیم‌های مختلف به‌اشتراک بگذارید، دوباره استفاده کنید و همگام‌سازی کنید.
 
-> **Key Concept:**
-> All fields exist within views - either **list views** (plural) or **edit views** (single).
-> JCB builds these automatically when you define them in your component.
-
 > **مفهوم کلیدی:**
-> همهٔ فیلدها درون ویوها قرار می‌گیرند؛ یا در ویوهای لیست (List Views) برای چند آیتم، یا در ویوهای ویرایش (Edit Views) برای یک آیتم.
+> همهٔ فیلدها درون ویوها قرار می‌گیرند - یا در **ویوهای لیست (List Views)** برای چند آیتم (plural) یا در **ویوهای ویرایش (Edit Views)** برای یک آیتم (single).
 > جوملا کامپوننت بیلدر (JCB) با تعریف فیلدها در کامپوننت، این ویوها را به‌صورت خودکار می‌سازد.
 
 ---
