@@ -173,12 +173,10 @@ SermondistributorHelperRoute::getSeriesRoute($slug);
 
 برای پشتیبانی از ویوی جدید "All Sermons":
 
-1. Go to **Component Config** in JCB.
-1. در JCB به **پیکربندی کامپوننت** بروید.
-2. Duplicate the relevant "Preacher" fields.
-2. فیلدهای مرتبط با "موعظه‌گر" را کپی کنید.
+1. در JCB به **پیکربندی کامپوننت Component Config** بروید.
+2. فیلدهای مرتبط با "پنددهندگان Preacher" را کپی کنید.
 3. Rename each to use the prefix `all_` (e.g., `all_display`, `all_hits`, `all_description`).
-3. نام هرکدام را طوری تغییر دهید که از پیشوند `all_` استفاده کند (مثلاً..، `all_display`، `all_hits`، `all_description`).
+3. نام هرکدام را طوری تغییر دهید که از پیشوند `all_` استفاده کند (مثلاً `all_display`، `all_hits`، `all_description`).
 4. Mark them as **Global**.
 4. آن‌ها را به‌عنوان **سراسری** علامت‌گذاری کنید.
 5. Add them under a new tab: **All**.
