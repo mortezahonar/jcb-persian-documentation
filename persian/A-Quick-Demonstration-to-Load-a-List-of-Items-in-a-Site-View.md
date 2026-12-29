@@ -186,8 +186,7 @@ SermondistributorHelperRoute::getSeriesRoute($slug);
 ## Example: Adding Config Fields
 ## مثال: افزودن فیلدهای تنظیمات Config Fields
 
-Example duplicated field:
-فیلد فیلد تکراری:
+مثال فیلد تکراری:
 
 ```
 Label: Show Sermon Description
