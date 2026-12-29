@@ -207,18 +207,14 @@ Default: Yes
 ---
 
 ## Step 9: Compile and Install the Component
-## گام ۹: کامپوننت را کامپایل و نصب کنید
+## گام ۹: کامپایل و نصب کمپوننت
 
 [00:25:38](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h25m38s)
 
-1. Click **Compile Component**.
-1. روی **کامپایل کامپوننت** کلیک کنید.
-2. Install the generated ZIP file through Joomla's Extension Manager.
-2. فایل ZIP تولیدشده را از طریق مدیر افزونه‌های جوملا نصب کنید'.
-3. Verify the new **All Sermons** site view appears in your menu item options.
-3. بررسی کنید که ویوی سایت جدید **همه موعظه‌ها** در گزینه‌های آیتم منوی شما نمایش داده شود.
-4. Set appropriate **permissions** under *Options → Permissions* (e.g., allow public access).
-4. مجوزهای مناسب را در **مجوزها** زیر *Options → Permissions* (e.g.، تنظیم کنید تا دسترسی عمومی مجاز شود).
+1. روی **کامپایل کامپوننت Compile Component** کلیک کنید.
+2. فایل ZIP تولیدشده را از طریق مدیر افزونه‌های جوملا Extension Manager نصب کنید.
+3. بررسی کنید که سایت‌ویوی جدید **All Sermons** در گزینه‌های آیتم منوی شما نمایش داده شود.
+4. سطح دسترسی مناسب را در **سطح دسترسی‌ها permissions** زیر *Options → Permissions* (مثلا دسترسی عمومی public را مجاز کنید).
 
 ---
 
