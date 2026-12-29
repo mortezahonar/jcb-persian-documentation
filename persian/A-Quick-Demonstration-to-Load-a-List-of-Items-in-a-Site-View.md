@@ -175,23 +175,19 @@ SermondistributorHelperRoute::getSeriesRoute($slug);
 
 1. در JCB به **پیکربندی کامپوننت Component Config** بروید.
 2. فیلدهای مرتبط با "پنددهندگان Preacher" را کپی کنید.
-3. Rename each to use the prefix `all_` (e.g., `all_display`, `all_hits`, `all_description`).
-3. نام هرکدام را طوری تغییر دهید که از پیشوند `all_` استفاده کند (مثلاً `all_display`، `all_hits`، `all_description`).
-4. Mark them as **Global**.
-4. آن‌ها را به‌عنوان **سراسری** علامت‌گذاری کنید.
-5. Add them under a new tab: **All**.
-5. آن‌ها را زیر یک زبانهٔ جدید اضافه کنید: **همه**.
+3. نام هرکدام را طوری تغییر دهید که از پیشوند `all_` استفاده کند (مثلا `all_display`، `all_hits`، `all_description`).
+4. آن‌ها را به‌عنوان **سراسری Global** علامت‌گذاری کنید.
+5. آن‌ها را زیر یک تب جدید اضافه کنید: **All**.
 
-This ensures your "All Sermons" view has its own customizable options.
-این کار تضمین می‌کند که ویوی "همه موعظه‌ها" گزینه‌های قابل‌سفارشی‌سازی مختص به خود را داشته باشد.
+این کار تضمین می‌کند که ویوی "همه پندها All Sermons" گزینه‌های قابل‌سفارشی‌سازی مختص به خود را داشته باشد.
 
 ---
 
 ## Example: Adding Config Fields
-## مثال: افزودن فیلدهای پیکربندی
+## مثال: افزودن فیلدهای تنظیمات Config Fields
 
 Example duplicated field:
-فیلد تکراری نمونه:
+فیلد فیلد تکراری:
 
 ```
 Label: Show Sermon Description
@@ -200,7 +196,6 @@ Type: Radio (Yes/No)
 Default: Yes
 ```
 
-Add others for:
 موارد دیگری برای این‌ها اضافه کنید:
 
 * `all_table_grid_list`
@@ -208,13 +203,12 @@ Add others for:
 * `all_icon`
 * `all_colour`
 
-After saving, JCB will include them in your component's `/config.xml`.
-پس از ذخیره، JCB آن‌ها را در کامپوننت‌تان قرار می‌دهد' `/config.xml`.
+پس از ذخیره، JCB آن‌ها را در کامپوننت‌تان قرار می‌دهد  `/config.xml`.
 
 ---
 
 ## Step 9: Compile and Install the Component
-## ۹. کامپوننت را کامپایل و نصب کنید
+## گام ۹: کامپوننت را کامپایل و نصب کنید
 
 [00:25:38](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h25m38s)
 
