@@ -162,20 +162,16 @@ SermondistributorHelperRoute::getSeriesRoute($slug);
 ---
 
 ## Step 8: Extend Component Configuration Fields
-## ۸. گسترش فیلدهای پیکربندی کامپوننت
+## گام ۸: گسترش فیلدهای پیکربندی کامپوننت
 
 [00:31:52](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h31m52s)
 
-The component's configuration defines global display options such as:
-پیکربندی کامپوننت' گزینه‌های سراسری نمایش را تعریف می‌کند مانند:
+پیکربندی کامپوننت گزینه‌های سراسری global نمایش را تعریف می‌کند مانند:
 
-* List style (table/grid/list)
-* سبک فهرست (جدول/شبکه/فهرست)
-* Show/Hide description, hits, downloads, etc.
-* نمایش/پنهان‌کردن توضیحات،، بازدیدها، دانلودها و غیره.
+* لیست استایل (table/grid/list)
+* نمایش/پنهان‌کردن توضیحات، بازدیدها، دانلودها و غیره.
 
-To support the new "All Sermons" view:
-برای پشتیبانی از ویوی جدید "همه موعظه‌ها":
+برای پشتیبانی از ویوی جدید "All Sermons":
 
 1. Go to **Component Config** in JCB.
 1. در JCB به **پیکربندی کامپوننت** بروید.
