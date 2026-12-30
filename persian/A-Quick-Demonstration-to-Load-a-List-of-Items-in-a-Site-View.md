@@ -239,14 +239,15 @@ Default: Yes
 ---
 
 ## Step 11: Verify Config Options
-## ۱۱. گزینه‌های پیکربندی را بررسی کنید
+## گام ۱۱: بررسی گزینه‌های پیکربندی
 
 [00:37:10](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h37m10s)
 
-Open your component's backend → **Options**.
-You'll now see a new **All** tab with settings such as:
-کامپوننت خود را باز کنید's backend → **Options**.
-اکنون یک 'll جدید خواهید دید **All** زبانه‌ای با تنظیماتی مانند:
+بک‌اند کامپوننت خود را باز کنید
+
+backend → **Options**.
+
+اکنون یک تب جدید **All** با تنظیماتی مانند زیر خواهید دید:
 
 * Display Style (Table / Grid / List)
 * سبک نمایش (جدول / شبکه‌ای / فهرست)
