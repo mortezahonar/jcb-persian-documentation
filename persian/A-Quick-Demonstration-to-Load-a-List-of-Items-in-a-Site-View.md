@@ -223,24 +223,18 @@ Default: Yes
 ---
 
 ## Step 10: Test the Frontend Display
-## ۱۰. نمایش فرانت‌اند را آزمایش کنید
+## گام ۱۰: نمایش فرانت‌اند را آزمایش کنید
 
 [00:29:38](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h29m38s)
 
-After creating and publishing sermons, refresh the frontend.
-پس از ایجاد و انتشار موعظه‌ها، فرانت‌اند را تازه‌سازی کنید.
+پس از ایجاد و انتشار sermons، فرانت‌اند را رفرش کنید.
 
-You should now see:
 اکنون باید این موارد را ببینید:
 
-* All sermons listed in a paginated table.
-* همه موعظه‌ها در یک جدول صفحه‌بندی‌شده فهرست شده‌اند.
-* Correct series, category, and hit data.
-* سری،، دسته‌بندی و داده‌ها را اصلاح کنید.
-* Working pagination (up to 100 items per page).
+* همه پندها در یک جدول صفحه‌بندی‌شده فهرست شده‌اند.
+* داده‌های صحیح سری، دسته‌بندی و بازدید.
 * صفحه‌بندی فعال (تا 100 مورد در هر صفحه).
-* Configurable layouts (grid/table/list) via backend options.
-* لایه‌های قابل‌پیکربندی (شبکه‌ای/جدولی/فهرستی) از طریق گزینه‌های بک‌اند.
+* لایه‌های قابل‌پیکربندی (شبکه‌ای grid/جدولی table/لیستی list) از طریق گزینه‌های بک‌اند.
 
 ---
 
