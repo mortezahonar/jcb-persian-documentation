@@ -244,7 +244,9 @@ Default: Yes
 [00:37:10](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h37m10s)
 
 بک‌اند کامپوننت خود را باز کنید
+
 backend → **Options**.
+
 اکنون یک تب جدید **All** با تنظیماتی مانند زیر خواهید دید:
 
 * سبک نمایش (جدول Table / شبکه‌ای Grid / فهرست List)
