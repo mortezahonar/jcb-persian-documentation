@@ -244,19 +244,13 @@ Default: Yes
 [00:37:10](https://www.youtube.com/watch?v=tiTIG0RZLDQ&t=00h37m10s)
 
 بک‌اند کامپوننت خود را باز کنید
-
 backend → **Options**.
-
 اکنون یک تب جدید **All** با تنظیماتی مانند زیر خواهید دید:
 
-* Display Style (Table / Grid / List)
-* سبک نمایش (جدول / شبکه‌ای / فهرست)
-* Show Hits
+* سبک نمایش (جدول Table / شبکه‌ای Grid / فهرست List)
 * نمایش بازدیدها
-* Show Description
 * نمایش توضیحات
 
-Adjust and test these to confirm the view updates dynamically.
 این موارد را تنظیم و آزمایش کنید تا مطمئن شوید ویو به‌صورت پویا به‌روزرسانی می‌شود.
 
 ---
