@@ -261,15 +261,11 @@ backend → **Options**.
 ## خلاصه
 
 You've successfully:
-شما با موفقیت':
+شما با موفقیت:
 
-* Created a **Dynamic GET** query to load all items.
-* یک کوئری **Dynamic GET** برای بارگذاری همه موارد ایجاد کردید.
-* Built a **new Site View** called *All Sermons*.
-* یک **ویوی سایت جدید** با نام *همه موعظه‌ها* ساختید.
-* Updated **templates and params** for the new view.
+* یک کوئری **Dynamic GET** برای بارگذاری همه آیتم‌ها ایجاد کردید.
+* یک **سایت‌ویوی جدید** با نام *All Sermons* ساختید.
 * **قالب‌ها و پارامترها** را برای ویوی جدید به‌روزرسانی کردید.
-* Added **component configuration fields** for custom layout control.
 * **فیلدهای پیکربندی کامپوننت** را برای کنترل لایه سفارشی اضافه کردید.
 * Compiled and tested your component in Joomla.
 * کامپوننت خود را در جوملا کامپایل و آزمایش کردید.
