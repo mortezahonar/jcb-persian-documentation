@@ -36,7 +36,7 @@ index.php?option=com_sermondistributor&view=preacher&id=12
 ---
 
 ## 2. The Router File and Its Methods
-## ۲. فایل مسیریاب و متدهای آن
+## ۲. فایل مسیریاب (روتر) و متدهای آن
 
 **[00:01:26 → 00:02:08]**
 
@@ -47,13 +47,10 @@ After compiling your component, navigate to:
 /components/com_sermondistributor/router.php
 ```
 
-This file contains two key methods inside a router class:
-این فایل شامل دو متد کلیدی درون یک کلاس مسیریاب است:
+این فایل شامل دو متد کلیدی درون یک کلاس مسیریاب (روتر) است:
 
-* `build($query)` - Converts URL parameters into SEF segments.
-* `build($query)` - پارامترهای URL را به بخش‌های SEF تبدیل می‌کند.
-* `parse($segments)` - Interprets SEF segments back into query variables.
-* `parse($segments)` - بخش‌های SEF را دوباره به متغیرهای کوئری تفسیر می‌کند.
+* متد `build($query)` - پارامترهای URL را به سگمنتهای (بخش‌های) SEF تبدیل می‌کند.
+* متد `parse($segments)` - بخش‌های SEF را دوباره به متغیرهای کوئری تفسیر می‌کند.
 
 Inside `parse()`, a `switch` statement evaluates the first segment, usually representing the **view name**.
 درون `parse()`، یک دستور `switch` نخستین بخش را ارزیابی می‌کند، که معمولاً نشان‌دهندهٔ نام **ویو**.
