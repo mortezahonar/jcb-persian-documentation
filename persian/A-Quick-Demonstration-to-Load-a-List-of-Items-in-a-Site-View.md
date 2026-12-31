@@ -278,9 +278,7 @@ backend → **Options**.
 * پس از کامپایل Dynamic GET ها در `/admin/models/get/` ذخیره می‌شوند.
 * آوررایدهای قالب را می‌توان در `/site/views/[view]/tmpl/` اضافه کرد.
 * فیلدهای پیکربندی به تعریف‌های XML در `/admin/config.xml` نگاشت می‌شوند.
-* Use `JRoute::_()` for SEF-compliant links.
-* برای پیوندهای سازگار با SEF از `JRoute::_()` استفاده کنید-.
-* Pagination defaults are managed through Joomla's core `pagination.php`.
-* مقادیر پیش‌فرض صفحه‌بندی از طریق هستهٔ جوملا' مدیریت می‌شوند `pagination.php`.
+* از `Route::_()` برای پیوندهای سازگار با SEF استفاده کنید.
+* مقادیر پیش‌فرض صفحه‌بندی از طریق `pagination.php` هسته جوملا مدیریت می‌شوند.
 
 ---
