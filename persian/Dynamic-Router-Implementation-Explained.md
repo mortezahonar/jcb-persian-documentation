@@ -12,14 +12,12 @@
 ---
 
 ## 1. Understanding Router Complexity
-## ۱. درک پیچیدگی مسیریاب
+## ۱. درک پیچیدگی مسیریاب (روتر router)
 
 **[00:00:00 → 00:00:49]**
 
-When a Joomla Component Builder component includes **Site Views** (frontend views), those views typically use **Dynamic Gets** to fetch data.
-The router then uses this data-combined with the view name-to construct **search engine friendly (SEF) URLs**.
-وقتی یک کامپوننت جوملا کامپوننت بیلدر شامل **ویوهای سایت** (ویوهای فرانت‌اند) باشد، این ویوها معمولاً برای دریافت داده از **Dynamic Getها** استفاده می‌کنند.
-سپس مسیریاب از این داده‌ها-همراه با نام ویو-برای ساخت **نشانی‌های اینترنتی سازگار با موتورهای جست‌وجو (SEF)** استفاده می‌کند.
+وقتی یک کامپوننت ساخته‌شده با Joomla Component Builder شامل **سایت‌ویوها** (ویوهای فرانت‌اند) است، آن ویوها معمولاً از **Dynamic Gets** برای دریافت داده استفاده می‌کنند.
+سپس مسیریاب (روتر) از این داده‌ها — همراه با نام ویو — برای ساخت **URL های سازگار با موتورهای جستجو (SEF)** استفاده می‌کند.
 
 For example:
 برای مثال:
