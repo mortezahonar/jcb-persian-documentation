@@ -1,15 +1,13 @@
 # Dynamic Router Implementation Explained
-# توضیح پیاده‌سازی مسیریاب پویا
+# توضیح پیاده‌سازی مسیریاب (روتر router) پویا
 
-**Video Reference:** [Dynamic Router Implementation Explained on YouTube](https://www.youtube.com/watch?v=hYycPLbaMos)
-**مرجع ویدئو:** [توضیح پیاده‌سازی مسیریاب پویا در YouTube](https://www.youtube.com/watch?v=hYycPLbaMos)
+**مرجع ویدئو:** [توضیح پیاده‌سازی مسیریاب (روتر router)  پویا در YouTube](https://www.youtube.com/watch?v=hYycPLbaMos)
 ---
 
 ## Overview
 ## مرور
 
-In this tutorial, we explore JCB's **new dynamic router implementation**, a system enhancement designed to reduce complexity and improve how URLs are built for your Joomla site views. This update primarily addresses issues in the **router's parsing and building processes**, especially for components that use **Dynamic Gets** in their **Site Views**.
-در این آموزش، JCB's **پیاده‌سازی جدید مسیریاب پویا**، را بررسی می‌کنیم بهبودی در سیستم که برای کاهش پیچیدگی و بهبود نحوهٔ ساخته‌شدن URLها برای ویوهای سایت جوملای شما طراحی شده است. این به‌روزرسانی عمدتاً به مشکلات فرایندهای تجزیه و ساخت **router's می‌پردازد**، به‌ویژه برای کامپوننت‌هایی که از **Dynamic Gets** در **ویوهای سایت**. خود استفاده می‌کنند
+در این آموزش، **پیاده‌سازی جدید مسیریاب (روتر) پویای** JCB را بررسی می‌کنیم، یک بهبود سیستمی که برای کاهش پیچیدگی و بهبود نحوه ساخته‌شدن URL ها برای سایت‌ویوهای جوملای شما طراحی شده است. این به‌روزرسانی عمدتا به مشکلات **فرایندهای تجزیه و ساخت مسیریاب (روتر)** می‌پردازد، به‌ویژه برای کامپوننت‌هایی که در **سایت‌‌ویوهای** خود از **Dynamic Gets** استفاده می‌کنند.
 
 ---
 
