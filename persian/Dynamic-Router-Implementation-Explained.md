@@ -31,8 +31,7 @@ index.php?option=com_sermondistributor&view=preacher&id=12
 /sermondistributor/preacher/john-doe
 ```
 
-JCB automatically generates a `router.php` file for each component, attempting to "guess" the relationships needed for URL parsing and building. While often correct, it can make incorrect assumptions when Dynamic Gets become complex.
-JCB برای هر کامپوننت به‌طور خودکار یک فایل `router.php` تولید می‌کند، تا تلاش کند روابط موردنیاز برای تجزیه و ساخت URL را "حدس بزند". اگرچه اغلب درست است، اما وقتی Dynamic Getها پیچیده می‌شوند ممکن است فرض‌های نادرستی داشته باشد.
+جوملا کمپوننت بیلدر JCB به‌طور خودکار برای هر کامپوننت یک فایل `router.php` تولید می‌کند و تلاش می‌کند روابط موردنیاز برای تجزیه و ساخت URL را "حدس" بزند. اگرچه اغلب درست است، اما وقتی Dynamic Gets پیچیده می‌شوند، می‌تواند فرض‌های نادرستی داشته باشد.
 
 ---
 
